@@ -1,0 +1,6 @@
+{
+  "name": "SUJITH AI",
+  "description": "Mobile-first AI coding IDE and multimodal workspace powered exclusively by SUJITH AI models, custom gateway routing, Model Studio, Model Arena, API Playground, and Prompt Library.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": []
+}
